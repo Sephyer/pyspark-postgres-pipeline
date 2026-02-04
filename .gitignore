@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Spark / Parquet
+data/
+spark-warehouse/
+*.parquet
+
+# Hadoop binaries (run scripts/setup_winutils.ps1 to download)
+hadoop/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
